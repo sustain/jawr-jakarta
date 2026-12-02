@@ -27,7 +27,7 @@
 
         <!-- Logging -->
         <slf4j.version>2.0.9</slf4j.version>
-        <log4j.version>2.21.1</log4j.version>
+        <log4j.version>2.25.4</log4j.version>
 
         <!-- JavaScript/CSS Processing -->
         <rhino.version>1.7.14</rhino.version>
